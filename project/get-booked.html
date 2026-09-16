@@ -15,200 +15,248 @@
       font-family: 'Hanken Grotesk', system-ui, sans-serif;
       background: #0f0d0c; color: #fff; min-height: 100vh;
     }
-    .top-nav {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 18px 24px; border-bottom: 1px solid rgba(255,255,255,0.07);
-    }
-    .nav-name {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: 14px;
-      text-transform: uppercase; letter-spacing: 0.06em; color: var(--lime); text-decoration: none;
-    }
-    .nav-back {
-      font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.45);
-      text-decoration: none; letter-spacing: 0.02em; transition: color 0.15s;
-    }
-    .nav-back:hover { color: var(--lime); }
+
+    /* HERO */
     .hero {
       background: linear-gradient(160deg, #2a1a24 0%, #0f0d0c 70%);
-      padding: 60px 24px 52px; text-align: center;
+      padding: 64px 24px 56px; text-align: center;
       border-bottom: 1px solid rgba(193,249,68,0.15);
     }
     .eyebrow {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 800; font-size: 11px;
-      text-transform: uppercase; letter-spacing: 0.14em; color: var(--lime); margin-bottom: 16px;
+      font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 11px;
+      text-transform: uppercase; letter-spacing: 0.16em; color: var(--lime); margin-bottom: 18px;
     }
     .hero-title {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 900;
-      font-size: clamp(34px, 10vw, 58px); text-transform: uppercase;
-      letter-spacing: -0.02em; line-height: 0.95; margin-bottom: 20px;
+      font-family: 'Archivo', sans-serif; font-weight: 900;
+      font-size: clamp(36px, 11vw, 64px); text-transform: uppercase;
+      letter-spacing: -0.02em; line-height: 0.92; margin-bottom: 22px;
     }
-    .hero-title .lime { color: var(--lime); }
-    .hero-title .highlight {
-      background: var(--lime); color: var(--ink); padding: 2px 10px 4px; display: inline-block;
-    }
+    .lime { color: var(--lime); }
+    .highlight { background: var(--lime); color: var(--ink); padding: 2px 10px 4px; display: inline-block; }
     .hero-sub {
-      font-size: clamp(16px, 4vw, 20px); font-weight: 600;
-      color: rgba(255,255,255,0.75); max-width: 520px;
-      margin: 0 auto 32px; line-height: 1.5;
+      font-size: clamp(17px, 4vw, 21px); font-weight: 600;
+      color: rgba(255,255,255,0.78); max-width: 540px;
+      margin: 0 auto 36px; line-height: 1.5;
     }
     .price-badge {
       display: inline-flex; align-items: baseline; gap: 6px;
       background: rgba(193,249,68,0.1); border: 2px solid var(--lime);
-      border-radius: 12px; padding: 10px 22px; margin-bottom: 32px;
+      border-radius: 12px; padding: 10px 24px; margin-bottom: 28px;
     }
     .price-num {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 900;
-      font-size: 40px; color: var(--lime); line-height: 1;
+      font-family: 'Archivo', sans-serif; font-weight: 900; font-size: 44px;
+      color: var(--lime); line-height: 1;
     }
-    .price-label {
-      font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.5);
-      text-transform: uppercase; letter-spacing: 0.06em;
-    }
+    .price-label { font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.06em; }
     .cta-btn {
       display: inline-block; background: var(--lime); color: var(--ink);
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 900; font-size: 17px;
-      text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none;
-      border-radius: 12px; padding: 18px 48px; cursor: pointer;
-      box-shadow: 4px 4px 0 rgba(193,249,68,0.35);
+      font-family: 'Archivo', sans-serif; font-weight: 900; font-size: 17px;
+      text-transform: uppercase; letter-spacing: 0.07em; text-decoration: none;
+      border-radius: 12px; padding: 20px 52px;
+      box-shadow: 4px 4px 0 rgba(193,249,68,0.3);
       transition: transform 0.12s ease, box-shadow 0.12s ease;
     }
-    .cta-btn:hover  { transform: translateY(-2px); box-shadow: 6px 6px 0 rgba(193,249,68,0.35); }
-    .cta-btn:active { transform: translateY(1px);  box-shadow: 2px 2px 0 rgba(193,249,68,0.35); }
-    .delivery-note { margin-top: 14px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.4); }
-    .page-body { max-width: 640px; margin: 0 auto; padding: 52px 24px 80px; }
+    .cta-btn:hover  { transform: translateY(-2px); box-shadow: 6px 6px 0 rgba(193,249,68,0.3); }
+    .cta-btn:active { transform: translateY(1px);  box-shadow: 2px 2px 0 rgba(193,249,68,0.3); }
+    .delivery-note { margin-top: 14px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.38); }
+
+    /* BODY */
+    .page-body { max-width: 660px; margin: 0 auto; padding: 56px 24px 88px; }
     .section-label {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 800; font-size: 11px;
-      text-transform: uppercase; letter-spacing: 0.14em; color: var(--lime); margin-bottom: 12px;
+      font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 11px;
+      text-transform: uppercase; letter-spacing: 0.16em; color: var(--lime); margin-bottom: 10px;
     }
     .section-heading {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 900;
-      font-size: clamp(24px, 6vw, 34px); text-transform: uppercase;
+      font-family: 'Archivo', sans-serif; font-weight: 900;
+      font-size: clamp(26px, 6vw, 36px); text-transform: uppercase;
       letter-spacing: -0.01em; line-height: 1.05; margin-bottom: 18px;
     }
     .body-text {
-      font-size: 17px; font-weight: 500; color: rgba(255,255,255,0.75);
-      line-height: 1.65; margin-bottom: 40px;
+      font-size: 17px; font-weight: 500; color: rgba(255,255,255,0.73);
+      line-height: 1.68; margin-bottom: 40px;
     }
-    .divider { border: none; border-top: 1px solid rgba(255,255,255,0.07); margin: 48px 0; }
-    .items-grid { display: flex; flex-direction: column; gap: 14px; margin-bottom: 40px; }
-    .item-card {
+    .divider { border: none; border-top: 1px solid rgba(255,255,255,0.07); margin: 52px 0; }
+
+    /* STEPS */
+    .steps { display: flex; flex-direction: column; gap: 18px; margin-bottom: 40px; }
+    .step-card {
       background: rgba(255,255,255,0.04); border: 1px solid rgba(193,249,68,0.18);
-      border-radius: 12px; padding: 18px 20px;
-      display: flex; align-items: flex-start; gap: 14px;
+      border-radius: 14px; padding: 22px 22px 20px;
+      display: flex; gap: 18px; align-items: flex-start;
     }
-    .item-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
-    .item-title {
-      font-family: 'Archivo', system-ui, sans-serif; font-weight: 800; font-size: 14px;
-      text-transform: uppercase; letter-spacing: 0.04em; color: var(--lime); margin-bottom: 4px;
+    .step-num {
+      font-family: 'Archivo', sans-serif; font-weight: 900; font-size: 28px;
+      color: var(--lime); line-height: 1; flex-shrink: 0; min-width: 28px;
     }
-    .item-desc { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.6); line-height: 1.5; }
-    .who-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 40px; }
+    .step-title {
+      font-family: 'Archivo', sans-serif; font-weight: 800; font-size: 15px;
+      text-transform: uppercase; letter-spacing: 0.04em; color: #fff; margin-bottom: 6px;
+    }
+    .step-desc { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.6); line-height: 1.55; }
+    .step-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tag {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      background: rgba(193,249,68,0.12); color: var(--lime);
+      border-radius: 999px; padding: 4px 10px;
+    }
+
+    /* WHO IT'S FOR */
+    .who-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 40px; }
     .who-list li {
-      display: flex; align-items: flex-start; gap: 10px;
-      font-size: 16px; font-weight: 600; color: rgba(255,255,255,0.8); line-height: 1.4;
+      display: flex; gap: 12px; font-size: 16px; font-weight: 600;
+      color: rgba(255,255,255,0.82); line-height: 1.4;
     }
-    .who-list li::before { content: '✓'; color: var(--lime); font-weight: 900; flex-shrink: 0; margin-top: 1px; }
+    .who-list li::before { content: '✓'; color: var(--lime); font-weight: 900; flex-shrink: 0; }
+
+    /* ABOUT */
+    .about-block {
+      background: rgba(255,255,255,0.03); border-left: 3px solid var(--lime);
+      border-radius: 0 12px 12px 0; padding: 24px 22px; margin-bottom: 52px;
+    }
+    .about-block .body-text { margin-bottom: 0; font-size: 16px; }
+
+    /* BOTTOM CTA */
     .bottom-cta {
-      text-align: center; background: rgba(193,249,68,0.06);
-      border: 1px solid rgba(193,249,68,0.2); border-radius: 16px; padding: 40px 24px; margin-top: 52px;
+      text-align: center; background: rgba(193,249,68,0.05);
+      border: 1px solid rgba(193,249,68,0.2); border-radius: 18px; padding: 48px 28px;
     }
     .bottom-cta .section-heading { margin-bottom: 12px; }
-    .bottom-cta .body-text { margin-bottom: 28px; }
+    .bottom-cta .body-text { margin-bottom: 30px; font-size: 16px; }
+
+    /* FOOTER */
+    footer {
+      text-align: center; padding: 32px 24px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+      font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.3);
+    }
+    footer a { color: var(--lime); text-decoration: none; }
   </style>
 </head>
 <body>
 
-  <nav class="top-nav">
-    <a class="nav-name" href="/">Erin Pompa</a>
-    <a class="nav-back" href="/">← Back</a>
-  </nav>
-
+  <!-- HERO -->
   <section class="hero">
-    <p class="eyebrow">Digital Download · $47</p>
+    <p class="eyebrow">Erin Pompa · Digital Download · $47</p>
     <h1 class="hero-title">
       <span class="lime">Get</span> <span class="highlight">Booked</span><br>
       The Speaker<br>Pipeline Toolkit
     </h1>
     <p class="hero-sub">
-      The exact system I use to build a speaking pipeline, set up a CRM, and get paid to speak — all in one place.
+      The exact 4-step system I used to go from high school teacher to six-figure national speaker — and get paid to do it.
     </p>
     <div class="price-badge">
       <span class="price-num">$47</span>
-      <span class="price-label">one-time</span>
+      <span class="price-label">one-time · instant access</span>
     </div>
     <br>
-    <a class="cta-btn" href="https://bio.site/erinpompa" target="_blank" rel="noopener">
-      Buy Now — Get Instant Access
+    <a class="cta-btn" href="https://connect.intuit.com/pay/Truthspeaks365/scs-v1-3a9f0a9ac7c946a6bdd836a2d3b225b0caa89f8f684546f0bfd0f3218e3ceddb7b9bfc16c3de4d9ba96416eff2312b01-1?locale=EN_US&cta=saveandcopylink" target="_blank" rel="noopener">
+      Get Instant Access — $47
     </a>
-    <p class="delivery-note">PDF + resource links delivered instantly after purchase.</p>
+    <p class="delivery-note">PDF + audio + video + downloads delivered instantly after purchase.</p>
   </section>
 
   <div class="page-body">
 
-    <p class="section-label">What This Is</p>
-    <h2 class="section-heading">Stop waiting to be discovered.<br>Start building your pipeline.</h2>
-    <p class="body-text">
-      Most speakers spend years saying yes to every free gig and hoping someone notices. This toolkit skips all of that. It's the actual framework I use to track opportunities, follow up strategically, and land paid speaking engagements — without an agent, without a massive following, and without winging it.
-    </p>
-
-    <hr class="divider">
-
-    <p class="section-label">What's Inside</p>
-    <h2 class="section-heading">Everything you need to get paid.</h2>
-    <div class="items-grid">
-      <div class="item-card">
-        <div class="item-icon">📋</div>
-        <div>
-          <div class="item-title">The Pipeline PDF</div>
-          <div class="item-desc">Step-by-step guide to building and managing your speaking pipeline from scratch.</div>
-        </div>
-      </div>
-      <div class="item-card">
-        <div class="item-icon">🗂️</div>
-        <div>
-          <div class="item-title">CRM Setup Guide</div>
-          <div class="item-desc">How to set up a simple CRM so no opportunity falls through the cracks.</div>
-        </div>
-      </div>
-      <div class="item-card">
-        <div class="item-icon">📝</div>
-        <div>
-          <div class="item-title">Templates & Scripts</div>
-          <div class="item-desc">Outreach templates, follow-up scripts, and pitch frameworks you can use right away.</div>
-        </div>
-      </div>
-      <div class="item-card">
-        <div class="item-icon">🎓</div>
-        <div>
-          <div class="item-title">Training Links</div>
-          <div class="item-desc">Curated resources and trainings to go deeper on every part of the process.</div>
-        </div>
-      </div>
+    <!-- WHO FROM -->
+    <div class="about-block">
+      <p class="body-text">
+        "Right now, about 70% of professional speakers are men. That is changing, and I want to be part of changing who is in front of the room. You don't have to have your whole story figured out to start. You just need to know who you speak to, the problem you solve, and how you help them solve it. That's it. Just start."
+        <br><br>— Erin Pompa, national speaker & founder of TruthSpeaks 365
+      </p>
     </div>
 
     <hr class="divider">
 
+    <!-- WHAT'S INSIDE -->
+    <p class="section-label">What's Inside</p>
+    <h2 class="section-heading">Four steps. A working pipeline by the end.</h2>
+    <div class="steps">
+
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div>
+          <div class="step-title">Building Your First Speaker Pipeline</div>
+          <div class="step-desc">Learn the exact pipeline framework Erin uses to track opportunities and stay consistent — even when you're starting from zero.</div>
+          <div class="step-tags">
+            <span class="tag">Audio Lesson</span>
+            <span class="tag">Pipeline Cheat Sheet</span>
+            <span class="tag">AI Prompt Sheet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div>
+          <div class="step-title">Your CRM: Paid vs. Free</div>
+          <div class="step-desc">Set up a simple CRM (starting with free Trello) so no opportunity falls through the cracks. We do it together, workshop-style.</div>
+          <div class="step-tags">
+            <span class="tag">Audio Intro</span>
+            <span class="tag">Video Walkthrough</span>
+            <span class="tag">CRM Cheat Sheet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div>
+          <div class="step-title">Commit and Work Your Pipeline</div>
+          <div class="step-desc">This is where the bookings come from. Set your working cadence and start moving contacts through your pipeline every single day.</div>
+          <div class="step-tags">
+            <span class="tag">Action Plan</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <div>
+          <div class="step-title">Pitching Email Templates</div>
+          <div class="step-desc">Done-for-you cold pitch email sequence ready to customize in your voice. Send them as you move contacts through your outreach stages.</div>
+          <div class="step-tags">
+            <span class="tag">Cold Pitch Email Sequence</span>
+            <span class="tag">Outreach Templates</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="divider">
+
+    <!-- WHO IT'S FOR -->
     <p class="section-label">Who This Is For</p>
     <h2 class="section-heading">You're in the right place if…</h2>
     <ul class="who-list">
-      <li>You're a speaker (or want to be one) and don't have a system yet</li>
-      <li>You've been speaking for free and want to start charging</li>
-      <li>You're tired of relying on word of mouth and want to be proactive</li>
-      <li>You want a real CRM setup, not a sticky note and a prayer</li>
-      <li>You're ready to treat speaking like the business it is</li>
+      <li>You want to speak professionally but have no idea where to start</li>
+      <li>You've been speaking for free and you're ready to get paid</li>
+      <li>You don't have a system — just a prayer and a few contacts</li>
+      <li>You want a real CRM setup, not a sticky note</li>
+      <li>You're ready to treat your speaking like the business it is</li>
+      <li>You want to be part of changing who is in the front of the room</li>
     </ul>
 
+    <!-- BOTTOM CTA -->
     <div class="bottom-cta">
-      <p class="section-label">Ready?</p>
-      <h2 class="section-heading">Get the toolkit for $47.</h2>
-      <p class="body-text">One PDF. Real templates. Instant access. No waiting on an email sequence.</p>
-      <a class="cta-btn" href="https://bio.site/erinpompa" target="_blank" rel="noopener">
-        Buy Now — Get Instant Access
+      <p class="section-label">Ready to get booked?</p>
+      <h2 class="section-heading">$47. Everything you need.<br>Start today.</h2>
+      <p class="body-text">
+        Audio lessons. Video walkthrough. Cheat sheets. Email templates. AI prompts. Instant access. No waiting on an email sequence.
+      </p>
+      <a class="cta-btn" href="https://connect.intuit.com/pay/Truthspeaks365/scs-v1-3a9f0a9ac7c946a6bdd836a2d3b225b0caa89f8f684546f0bfd0f3218e3ceddb7b9bfc16c3de4d9ba96416eff2312b01-1?locale=EN_US&cta=saveandcopylink" target="_blank" rel="noopener">
+        Get Instant Access — $47
       </a>
-      <p class="delivery-note" style="margin-top:14px;">PDF + resource links delivered instantly after purchase.</p>
+      <p class="delivery-note" style="margin-top:14px;">Everything delivered the moment you pay.</p>
     </div>
 
   </div>
+
+  <footer>
+    <p style="margin-bottom:10px;">You'll receive your download link via the email you paid with. Make sure to check your spam folder.</p>
+    <p style="margin-bottom:18px;">Having trouble accessing it? Email <a href="mailto:support@erinpompa.com">support@erinpompa.com</a></p>
+    <p>© Erin Pompa · <a href="https://erinpompa.com">erinpompa.com</a></p>
+  </footer>
 
 </body>
 </html>
