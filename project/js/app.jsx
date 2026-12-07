@@ -1,5 +1,5 @@
 /* =====================================================================
-   APP — Erin Pompa homepage composition
+   APP â Erin Pompa homepage composition
    ===================================================================== */
 
 const App = () => {
@@ -17,6 +17,7 @@ const App = () => {
       <Nav />
       <Hero />
       <Logos />
+      <Reach />
       <WhoSheServes />
       <Reel />
       <Reviews />
