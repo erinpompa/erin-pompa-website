@@ -1,5 +1,5 @@
 /* =====================================================================
-   ABOUT — Erin Pompa
+   ABOUT â Erin Pompa
    Same arena vibe as the homepage. Uses primitives from ui.jsx.
    Voice: first person where Erin speaks to you (intro/story/spark),
    third person in the formal bio.
@@ -16,9 +16,6 @@ const ABOUT_ITEMS = [
   { label: "Speaking", sub: [
     { label: "For Youth", href: "speaking.html" },
     { label: "For Educators & Adults", href: "speaking.html#adults" },
-  ]},
-  { label: "Coaching", sub: [
-    { label: "Digital Downloads", href: "coaching.html#downloads" },
   ]},
   { label: "TruthSpeaks 365", href: "https://truthspeaks365.com" },
   { label: "Contact", href: "contact.html" },
@@ -288,7 +285,7 @@ const Spark = () => (
       </Reveal>
       <Reveal delay={3}>
         <div style={{ marginTop: 34 }}>
-          <Button variant="lime" shape="cutout" size="lg" onClick={openUrl(TS_URL)}>Bring TruthSpeaks 365 to you →</Button>
+          <Button variant="lime" shape="cutout" size="lg" onClick={openUrl(TS_URL)}>Bring TruthSpeaks 365 to you â</Button>
         </div>
       </Reveal>
     </div>
@@ -313,11 +310,11 @@ const RECOGNITION = [
   "Keynote, New Hampshire & Montana state student leadership conferences, 2025",
   "Returning keynote, Michigan state student leadership conference, 2026",
 ];
-// Stats bar — edit these numbers to update the page.
+// Stats bar â edit these numbers to update the page.
 const STATS = [
   { num: "18,988+", label: "Students reached" },
   { num: "162", label: "Schools & organizations impacted" },
-  { num: "∞", label: "Perspective shifts" },
+  { num: "â", label: "Perspective shifts" },
 ];
 // Rolls a number up from 0 to its total when scrolled into view.
 const CountUp = ({ value, style }) => {
@@ -347,7 +344,7 @@ const CountUp = ({ value, style }) => {
               if (p < 1) requestAnimationFrame(tick);
               else setDisplay(target.toLocaleString("en-US"));
             } else {
-              // roll random scrambling digits, then land on the symbol (∞)
+              // roll random scrambling digits, then land on the symbol (â)
               if (p < 1) {
                 const digits = Math.random() > 0.5 ? 4 : 3;
                 let r = "";
@@ -385,7 +382,7 @@ const Bio = () => (
         </Reveal>
         <Reveal delay={1}>
           <div style={{ fontFamily: "var(--font-body)", fontWeight: 800, fontSize: 15, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--ink-500)" }}>
-            Speaker · Author · Educator · Founder of TruthSpeaks 365
+            Speaker Â· Author Â· Educator Â· Founder of TruthSpeaks 365
           </div>
         </Reveal>
       </div>
@@ -456,7 +453,7 @@ const AboutCTA = () => (
         </h2>
       </Reveal>
       <Reveal delay={3}>
-        <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Let's talk →</Button>
+        <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Let's talk â</Button>
       </Reveal>
     </div>
   </section>
@@ -482,8 +479,8 @@ const AboutFooter = () => (
     </div>
     <div style={{ maxWidth: 1240, margin: "36px auto 0", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12,
       fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>
-      <span>© 2026 Erin Pompa · TruthSpeaks 365</span>
-      <span>Speaker · Author · Educator</span>
+      <span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
+      <span>Speaker Â· Author Â· Educator</span>
     </div>
   </footer>
 );
