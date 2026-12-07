@@ -1,5 +1,5 @@
 /* =====================================================================
-LET'S CONNECT (Contact) — Erin Pompa
+LET'S CONNECT (Contact) â Erin Pompa
 Split hero, reason selector, inquiry form. Uses primitives from ui.jsx.
 ===================================================================== */
 
@@ -25,9 +25,6 @@ const CONTACT_ITEMS = [
   { label: "Speaking", sub: [
     { label: "For Youth", href: "speaking.html" },
     { label: "For Educators & Adults", href: "speaking.html#adults" },
-  ]},
-  { label: "Coaching", sub: [
-    { label: "Digital Downloads", href: "coaching.html#downloads" },
   ]},
   { label: "TruthSpeaks 365", href: "https://truthspeaks365.com" },
   { label: "Contact", href: "contact.html" },
@@ -217,10 +214,10 @@ boxShadow: "0 24px 60px rgba(0,0,0,0.5)"
 
 /* ---------- REASONS ---------- */
 const REASONS = [
-{ key: "youth", color: "var(--sky)", icon: "🎤", title: "Youth Talk", desc: "Book a presentation for schools, student leadership, anything involving our youth.", href: CAL_URL, formTitle: "Booking Inquiry", events: ["Student Leadership Conference", "School Assembly", "Adult Presentation"] },
-{ key: "adults", color: "var(--pink)", icon: "🏫", title: "Adult Presentation", desc: "Book staff development days and conferences.", href: CAL_URL, formTitle: "Booking Inquiry", events: ["Student Leadership Conference", "School Assembly", "Adult Presentation"] },
-{ key: "book", color: "var(--violet)", icon: "📖", title: "Book Coming Soon", desc: "My book is dropping in 2027 and you do not want to miss it. Click below to be a part of the journey.", href: BOOK_URL, formTitle: "Be the First to Know", events: ["Book launch list", "Other"] },
-{ key: "connect", color: "var(--lime)", icon: "🤎", title: "Just Connect", desc: "Just want to say hello? Send me a DM on Instagram.", href: "https://www.instagram.com/theerinpompa/", formTitle: "Say Hello", events: ["General Question", "Collaboration", "Other"] },
+{ key: "youth", color: "var(--sky)", icon: "ð¤", title: "Youth Talk", desc: "Book a presentation for schools, student leadership, anything involving our youth.", href: CAL_URL, formTitle: "Booking Inquiry", events: ["Student Leadership Conference", "School Assembly", "Adult Presentation"] },
+{ key: "adults", color: "var(--pink)", icon: "ð«", title: "Adult Presentation", desc: "Book staff development days and conferences.", href: CAL_URL, formTitle: "Booking Inquiry", events: ["Student Leadership Conference", "School Assembly", "Adult Presentation"] },
+{ key: "book", color: "var(--violet)", icon: "ð", title: "Book Coming Soon", desc: "My book is dropping in 2027 and you do not want to miss it. Click below to be a part of the journey.", href: BOOK_URL, formTitle: "Be the First to Know", events: ["Book launch list", "Other"] },
+{ key: "connect", color: "var(--lime)", icon: "ð¤", title: "Just Connect", desc: "Just want to say hello? Send me a DM on Instagram.", href: "https://www.instagram.com/theerinpompa/", formTitle: "Say Hello", events: ["General Question", "Collaboration", "Other"] },
 ];
 
 const ReasonCard = ({ r, active, onClick }) => {
@@ -378,8 +375,8 @@ Erin <span style={{ color: "var(--pink)" }}>Pompa</span>
 </div>
 </div>
 <div style={{ maxWidth: 1240, margin: "36px auto 0", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>
-<span>© 2026 Erin Pompa · TruthSpeaks 365</span>
-<span>Speaker · Author · Educator</span>
+<span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
+<span>Speaker Â· Author Â· Educator</span>
 </div>
 </footer>
 );
