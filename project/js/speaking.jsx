@@ -1,5 +1,5 @@
 /* =====================================================================
-   SPEAKING — Erin Pompa
+   SPEAKING â Erin Pompa
    One page, two views: For Youth / For Educators & Adults.
    Same arena vibe. Uses primitives from ui.jsx.
    ===================================================================== */
@@ -14,9 +14,6 @@ const SPEAKING_ITEMS = [
   { label: "Speaking", sub: [
     { label: "For Youth", href: "speaking.html" },
     { label: "For Educators & Adults", href: "speaking.html#adults" },
-  ]},
-  { label: "Coaching", sub: [
-    { label: "Digital Downloads", href: "coaching.html#downloads" },
   ]},
   { label: "TruthSpeaks 365", href: "https://truthspeaks365.com" },
   { label: "Contact", href: "contact.html" },
@@ -273,7 +270,7 @@ const TalkCard = ({ talk, color }) => (
         ))}
       </ul>
 
-      <Button variant="pink" shape="blob" size="lg" onClick={openUrl("https://calendar.app.google/4FLTt7E3PFsGrX6h8")}>Book this talk ↗</Button>
+      <Button variant="pink" shape="blob" size="lg" onClick={openUrl("https://calendar.app.google/4FLTt7E3PFsGrX6h8")}>Book this talk â</Button>
     </div>
   </div>
 );
@@ -398,8 +395,8 @@ const SpeakingFooter = () => (
     </div>
     <div style={{ maxWidth: 1240, margin: "36px auto 0", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12,
       fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>
-      <span>© 2026 Erin Pompa · TruthSpeaks 365</span>
-      <span>Speaker · Author · Educator</span>
+      <span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
+      <span>Speaker Â· Author Â· Educator</span>
     </div>
   </footer>
 );
