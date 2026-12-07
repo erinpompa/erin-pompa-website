@@ -1,11 +1,11 @@
 /* =====================================================================
-   SECTIONS — Erin Pompa homepage
-   Flow: Hero · Who she's served (logos) · What people are saying ·
-         Who she serves (Youth/Adults) · The Book · TruthSpeaks 365 ·
-         Stay in the room · Book Erin · Footer
+   SECTIONS â Erin Pompa homepage
+   Flow: Hero Â· Who she's served (logos) Â· What people are saying Â·
+         Who she serves (Youth/Adults) Â· The Book Â· TruthSpeaks 365 Â·
+         Stay in the room Â· Book Erin Â· Footer
    ===================================================================== */
 
-const go = (msg) => () => alert(msg + "\n\n(Placeholder — wire to real booking / link.)");
+const go = (msg) => () => alert(msg + "\n\n(Placeholder â wire to real booking / link.)");
 const CAL_URL = "https://calendar.app.google/4FLTt7E3PFsGrX6h8";
 const BOOK_URL = "https://webforms.pipedrive.com/f/clTep0VNxXRyL9v4qQAQH1MknN1K5SsbuThJFHcYabdZNS63Ki18JRtYVXQpC4UtRF";
 const TS_URL = "https://truthspeaks365.com";
@@ -215,7 +215,7 @@ const Hero = () => {
   return (
   <section style={{ background: "var(--ink)", color: "var(--white)", position: "relative",
     minHeight: "100vh", display: "flex", alignItems: "center", paddingTop: 120, paddingBottom: 96, overflow: "hidden" }}>
-    {/* full-bleed background video (YouTube IFrame API) — decorative, hidden from a11y tree */}
+    {/* full-bleed background video (YouTube IFrame API) â decorative, hidden from a11y tree */}
     <div className="video-bg" aria-hidden="true">
       <div id="hero-yt" className="yt-frame"></div>
     </div>
@@ -253,7 +253,7 @@ const Hero = () => {
           </p>
         </Reveal>
         <Reveal delay={4}>
-          <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Book me to speak →</Button>
+          <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Book me to speak â</Button>
         </Reveal>
       </div>
     </div>
@@ -369,6 +369,39 @@ const Logos = () => {
   );
 };
 
+
+/* ---------- REACH STATS ---------- */
+const REACH_STATS = [
+  { num: "30,563", label: "Students served" },
+  { num: "2,937", label: "Adults served" },
+  { num: "91.20%", label: "Student engagement rate" },
+  { num: "∞", label: "Perspective shifts" },
+];
+const Reach = () => (
+  <section className="section" style={{ background: "var(--ink)", color: "var(--white)", paddingTop: 72, paddingBottom: 72 }}>
+    <div className="wrap">
+      <Reveal><Kicker style={{ marginBottom: 14 }}>The reach</Kicker></Reveal>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "32px 24px", marginTop: 36 }}>
+        {REACH_STATS.map((s, i) => (
+          <Reveal key={i} delay={i}>
+            <div style={{ textAlign: "center" }}>
+              <div style={{ fontFamily: "var(--font-display)", fontWeight: 900, textTransform: "uppercase",
+                letterSpacing: "-0.03em", fontSize: "clamp(32px, 4vw, 56px)", lineHeight: 1,
+                color: i % 2 === 0 ? "var(--lime)" : "var(--pink)", marginBottom: 8 }}>
+                {s.num}
+              </div>
+              <div style={{ fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 14,
+                letterSpacing: "0.08em", textTransform: "uppercase", color: "rgba(255,255,255,0.7)" }}>
+                {s.label}
+              </div>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+    </div>
+  </section>
+);
+
 /* ---------- THE REEL ---------- */
 const REEL_ID = "vV7Fi1ZZaJE";
 const Reel = () => {
@@ -433,9 +466,9 @@ const Reel = () => {
 
 /* ---------- WHAT PEOPLE ARE SAYING (reviews) ---------- */
 const REVIEWS = [
-  { q: "Erin captivated an audience of over 250 of our members. She even outranked the food in our participant surveys, which is truly a first. Her message of resilience and of making healthy, positive decisions is exactly what our future health professionals need. We would love to have her back as a permanent fixture at our conferences.", who: "Jessica Enright", role: "Program Coordinator · VT HOSA Future Health Professionals" },
-  { q: "Meeting Erin and her team was such a pleasure. We brought her to a conference and an auditorium-style workshop for high schoolers, and each time was a huge success. She connects with teens and builds a rapport that has them truly participating and thinking deeply about the issues she speaks about. On a personal level, her ideas and delivery were so useful for my own life, not just with the students I work with, but with my own child. She brings the house down with her incredible energy.", who: "Agnieszka Kajrukszto", role: "Program Director · Children's Aid and Family Services, NJ" },
-  { q: "Erin was an amazing presenter and a fabulous professional to work with. She was the keynote speaker at the ASAP NJ Conference, and from our first conversation her energy was beaming. She met with us several times beforehand, asked clarifying questions, and took the time to truly know her audience. During the presentation she was approachable, lively, and brilliant. I knew she would be a hit, but she was a perfect 10. She literally inflated the room with life and light. Any school or business would be lucky to have Erin as a presenter.", who: "Toni Anthony", role: "ASAP NJ Conference Coordinator · Cranford High School SAC" },
+  { q: "Erin captivated an audience of over 250 of our members. She even outranked the food in our participant surveys, which is truly a first. Her message of resilience and of making healthy, positive decisions is exactly what our future health professionals need. We would love to have her back as a permanent fixture at our conferences.", who: "Jessica Enright", role: "Program Coordinator Â· VT HOSA Future Health Professionals" },
+  { q: "Meeting Erin and her team was such a pleasure. We brought her to a conference and an auditorium-style workshop for high schoolers, and each time was a huge success. She connects with teens and builds a rapport that has them truly participating and thinking deeply about the issues she speaks about. On a personal level, her ideas and delivery were so useful for my own life, not just with the students I work with, but with my own child. She brings the house down with her incredible energy.", who: "Agnieszka Kajrukszto", role: "Program Director Â· Children's Aid and Family Services, NJ" },
+  { q: "Erin was an amazing presenter and a fabulous professional to work with. She was the keynote speaker at the ASAP NJ Conference, and from our first conversation her energy was beaming. She met with us several times beforehand, asked clarifying questions, and took the time to truly know her audience. During the presentation she was approachable, lively, and brilliant. I knew she would be a hit, but she was a perfect 10. She literally inflated the room with life and light. Any school or business would be lucky to have Erin as a presenter.", who: "Toni Anthony", role: "ASAP NJ Conference Coordinator Â· Cranford High School SAC" },
 ];
 const Reviews = () => (
   <section id="reviews" className="section grain" style={{ background: "var(--ink)", color: "var(--white)", position: "relative" }}>
@@ -455,7 +488,7 @@ const Reviews = () => (
             Erin is an <HL color="var(--pink)">absolutely wonderful speaker.</HL> The way she connected so quickly with our students was impressive. I first had her speak to our high school students, and her story is <HL color="var(--pink)">relatable and powerful.</HL> Our students were so moved that I needed her to come speak at our middle school too. I've never received so many thank-you's from staff for bringing her in. <HL color="var(--pink)">Powerful words from a powerful woman.</HL> Thank you, Erin!
           </p>
           <div style={{ fontFamily: "var(--font-body)", fontWeight: 800, fontSize: 17, color: "var(--lime)", letterSpacing: "0.02em" }}>Beverly Gross</div>
-          <div style={{ fontSize: 14, color: "var(--fg-on-dark2)", marginTop: 2 }}>SAC · Asbury Park School District</div>
+          <div style={{ fontSize: 14, color: "var(--fg-on-dark2)", marginTop: 2 }}>SAC Â· Asbury Park School District</div>
         </div>
       </Reveal>
       <div className="cards-3" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 22 }}>
@@ -473,7 +506,7 @@ const Reviews = () => (
       </div>
       <Reveal delay={2}>
         <div style={{ display: "flex", justifyContent: "center", marginTop: 46 }}>
-          <Button variant="pink" shape="cutout" size="lg" onClick={() => window.open("https://www.google.com/maps/place/Erin+Pompa/@46.423669,-129.9427085,9175429m/data=!3m1!1e3!4m8!3m7!1s0x623732a14bbe4d0b:0xd4e23bac9a126c98!8m2!3d46.423669!4d-129.9427086!9m1!1b1!16s%2Fg%2F11pd0_14z4?entry=ttu", "_blank")}>Read more reviews →</Button>
+          <Button variant="pink" shape="cutout" size="lg" onClick={() => window.open("https://www.google.com/maps/place/Erin+Pompa/@46.423669,-129.9427085,9175429m/data=!3m1!1e3!4m8!3m7!1s0x623732a14bbe4d0b:0xd4e23bac9a126c98!8m2!3d46.423669!4d-129.9427086!9m1!1b1!16s%2Fg%2F11pd0_14z4?entry=ttu", "_blank")}>Read more reviews â</Button>
         </div>
       </Reveal>
     </div>
@@ -576,7 +609,7 @@ const BookTeaser = () => (
           </p>
         </Reveal>
         <Reveal delay={3}>
-          <Button variant="lime" shape="cutout" size="lg" onClick={openUrl(BOOK_URL)}>Notify me →</Button>
+          <Button variant="lime" shape="cutout" size="lg" onClick={openUrl(BOOK_URL)}>Notify me â</Button>
         </Reveal>
       </div>
     </div>
@@ -612,7 +645,7 @@ const Schools = () => (
             </p>
           </Reveal>
           <Reveal delay={3}>
-            <Button variant="white" shape="cutout" size="lg" onClick={openUrl(TS_URL)}>Bring us to your school →</Button>
+            <Button variant="white" shape="cutout" size="lg" onClick={openUrl(TS_URL)}>Bring us to your school â</Button>
           </Reveal>
         </div>
         <Reveal delay={2}>
@@ -647,7 +680,7 @@ const BookCTA = () => (
         </p>
       </Reveal>
       <Reveal delay={3}>
-        <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Schedule your free call now →</Button>
+        <Button variant="pink" shape="blob" size="lg" onClick={openUrl(CAL_URL)}>Schedule your free call now â</Button>
       </Reveal>
     </div>
   </section>
@@ -674,10 +707,10 @@ const Footer = () => (
     </div>
     <div style={{ maxWidth: 1240, margin: "36px auto 0", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12,
       fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>
-      <span>© 2026 Erin Pompa · TruthSpeaks 365</span>
-      <span>Speaker · Author · Educator</span>
+      <span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
+      <span>Speaker Â· Author Â· Educator</span>
     </div>
   </footer>
 );
 
-Object.assign(window, { Nav, Hero, Logos, Reel, Reviews, WhoSheServes, Banner, BookTeaser, Schools, BookCTA, Footer });
+Object.assign(window, { Nav, Hero, Logos, Reach, Reel, Reviews, WhoSheServes, Banner, BookTeaser, Schools, BookCTA, Footer });
