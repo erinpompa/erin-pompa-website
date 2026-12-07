@@ -23,7 +23,8 @@ const NAV_ITEMS = [
   //   { label: "Digital Downloads", href: "coaching.html#downloads" },
   // ]},
   { label: "TruthSpeaks 365", href: "https://truthspeaks365.com" },
-  { label: "Contact", href: "contact.html" },
+  { label: "FAQ", href: "faq.html" },
+{ label: "Contact", href: "contact.html" },
 ];
 const Nav = () => {
   const [scrolled, setScrolled] = React.useState(false);
@@ -249,7 +250,7 @@ const Hero = () => {
         <Reveal delay={3}>
           <p style={{ fontFamily: "var(--font-body)", fontSize: "clamp(17px, 1.9vw, 20px)", fontWeight: 500,
             lineHeight: 1.55, color: "var(--fg-on-dark1)", maxWidth: 560, margin: "0 0 34px" }}>
-            I'll help you embrace the power of a <Script color="var(--lime)" style={{ fontSize: "1.45em" }}>perspective shift.</Script>
+            New Jersey motivational speaker, author, and educator helping schools, youth organizations, and conferences embrace the power of a <Script color="var(--lime)" style={{ fontSize: "1.45em" }}>perspective shift.</Script>
           </p>
         </Reveal>
         <Reveal delay={4}>
@@ -516,10 +517,10 @@ const Reviews = () => (
 /* ---------- WHO SHE SERVES (Youth / Adults) ---------- */
 const AUDIENCES = [
   { key: "youth", label: "Youth", hl: "var(--sky)", href: "speaking.html",
-    line: (<>Empowering young people to build resilience, lead with confidence, and make healthy, responsible choices through the power of a <Script color="var(--lime)" style={{ fontSize: "1.32em" }}>perspective shift.</Script></>),
+    line: (<>School assembly and keynote speaker empowering young people to build resilience, lead with confidence, and make healthy, responsible choices through the power of a <Script color="var(--lime)" style={{ fontSize: "1.32em" }}>perspective shift.</Script></>),
     formats: ["Keynotes", "Assemblies", "Workshops"], cta: "Click here" },
   { key: "adults", label: "Adults", hl: "var(--pink)", href: "speaking.html#adults",
-    line: (<>Helping teachers, advisors, counselors, student assistant coordinators, and all who serve youth reclaim their purpose, restore their spirit, and pour back into themselves so they can keep pouring into our students through the power of a <Script color="var(--lime)" style={{ fontSize: "1.32em" }}>perspective shift.</Script></>),
+    line: (<>Professional development speaker helping teachers, advisors, counselors, student assistant coordinators, and all who serve youth reclaim their purpose, restore their spirit, and pour back into themselves so they can keep pouring into our students through the power of a <Script color="var(--lime)" style={{ fontSize: "1.32em" }}>perspective shift.</Script></>),
     formats: ["Staff in-service", "PD trainings"], cta: "Click here" },
 ];
 const AudienceCard = ({ label, hl, line, formats, cta, delay, href }) => {
@@ -676,7 +677,7 @@ const BookCTA = () => (
       </Reveal>
       <Reveal delay={2}>
         <p style={{ fontSize: 21, lineHeight: 1.5, color: "var(--fg-on-dark2)", fontWeight: 500, maxWidth: 560, margin: "0 auto 36px" }}>
-          Schools, conferences, staff trainings.
+          Schools, youth organizations, conferences, and staff trainings.
         </p>
       </Reveal>
       <Reveal delay={3}>
@@ -707,7 +708,8 @@ const Footer = () => (
     </div>
     <div style={{ maxWidth: 1240, margin: "36px auto 0", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12,
       fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.45)" }}>
-      <span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
+      <span>Based in New Jersey Â· Serving schools and organizations nationwide.</span>
+<span>Â© 2026 Erin Pompa Â· TruthSpeaks 365</span>
       <span>Speaker Â· Author Â· Educator</span>
     </div>
   </footer>
