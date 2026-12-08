@@ -5,7 +5,7 @@
    ===================================================================== */
 
 const CAL_URL = "https://calendar.app.google/4FLTt7E3PFsGrX6h8";
-const BOOK_URL = "https://webforms.pipedrive.com/f/clTep0VNxXRyL9v4qQAQH1MknN1K5SsbuThJFHcYabdZNS63Ki18JRtYVXQpC4UtRF";
+const BOOK_URL = "https://www.cognitoforms.com/TruthSpeaks365/ErinPompaBookWaitlist";
 const TS_URL = "https://truthspeaks365.com";
 const openUrl = (url) => () => window.open(url, "_blank", "noopener");
 
@@ -108,64 +108,6 @@ const Nav = () => {
             );
           })}
           <Button variant="pink" shape="cutout" size="sm" onClick={openUrl("https://calendar.app.google/cvDWxLCAQ9Lv8SHr8")}>Book Erin</Button>
-        </nav>
-        <button className="hamburger" onClick={() => setMenuOpen(o => !o)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
-          <Icon name={menuOpen ? "x" : "menu"} size={26} color="var(--white)" />
-        </button>
-      </header>
-      {menuOpen && (
-        <div className="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
-          {NAV_ITEMS.map(item => {
-            if (item.sub) {
-              const isExp = mobileExp === item.label;
-              return (
-                <div key={item.label}>
-                  <button onClick={() => setMobileExp(isExp ? null : item.label)} style={{
-                    fontFamily: "var(--font-body)", fontWeight: 800, fontSize: 26, letterSpacing: "-0.01em",
-                    color: "var(--white)", background: "none", border: "none", cursor: "pointer",
-                    display: "flex", alignItems: "center", justifyContent: "space-between",
-                    width: "100%", padding: "0", textAlign: "left"
-                  }} className="mobile-menu-link">
-                    <span>{item.label}</span>
-                    <svg width="14" height="9" viewBox="0 0 14 9" fill="none" style={{ transition: "transform .2s", transform: isExp ? "rotate(180deg)" : "none", flexShrink: 0 }}>
-                      <path d="M1 1l6 6 6-6" stroke="rgba(255,255,255,0.6)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </button>
-                  {isExp && item.sub.map(s => (
-                    <a key={s.label} href={s.href} className="mobile-menu-link"
-                      onClick={() => setMenuOpen(false)}
-                      style={{ fontSize: 20, color: "rgba(255,255,255,0.72)", paddingLeft: 20 }}>
-                      {s.label}
-                    </a>
-                  ))}
-                </div>
-              );
-            }
-            return (
-              <a key={item.label} href={item.href}
-                target={item.href.startsWith("http") ? "_blank" : undefined}
-                rel="noopener"
-                className="mobile-menu-link"
-                onClick={() => setMenuOpen(false)}
-              >{item.label}</a>
-            );
-          })}
-          <div style={{ marginTop: 36, paddingTop: 8 }}>
-            <Button variant="pink" shape="cutout" size="lg"
-              onClick={() => { window.open(CAL_URL, "_blank", "noopener"); setMenuOpen(false); }}>
-              Book Erin
-            </Button>
-          </div>
-        </div>
-      )}
-    </>
-  );
-};
-iteSpace: "nowrap"
-              }}>{item.label}</a>
-            );
-          })}
-          <Button variant="pink" shape="cutout" size="sm" onClick={openUrl("PH_BOOK_CAL_URL")}>Book Erin</Button>
         </nav>
         <button className="hamburger" onClick={() => setMenuOpen(o => !o)} aria-label={menuOpen ? "Close menu" : "Open menu"}>
           <Icon name={menuOpen ? "x" : "menu"} size={26} color="var(--white)" />
