@@ -19,9 +19,10 @@ const App = () => {
       <Logos />
       <Reach />
       <WhoSheServes />
-      <Reel />
+      <Reels />
       <Reviews />
-      <Schools />
+      <CorporatePackage />
+          <Schools />
       <BookTeaser />
       <BookCTA />
 
